@@ -14,7 +14,7 @@ public class Demo {
     // protected access
     protected String protectedMsg = "PROTECTED: accessible in subclass";
 
-    // method to access private variable
+    
     public String getPrivateMsg() {
         return privateMsg;
     }
